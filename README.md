@@ -6,6 +6,6 @@ I like the point where hardware meets software: measuring how something behaves,
 
 **What I work with:** Python, test planning (DoE), signal processing, data analysis, ESP32
 
-**How I code:** I work a lot with AI agents, and I say so in my projects.
+**How I code:** I work a lot with AI agents
 
 My work at BMW is confidential, so everything here is built separately using public data.
